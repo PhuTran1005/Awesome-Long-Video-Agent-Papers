@@ -12,10 +12,9 @@ This living reading list tracks newly added methods that have not yet been integ
 
 Papers are ordered by their first public release date, newest first. Dates use **YYYY-MM-DD**; use **YYYY-MM** when the exact day cannot be verified. If only the year is known, use **YYYY**. Within the same month or year, place entries with incomplete dates after entries with more precise dates.
 
-*No methods have been added to this list yet. [Suggest the first addition](https://github.com/PhuTran1005/Awesome-Long-Video-Agent-Papers/issues/new?template=paper.yml).*
-
 | Released | Method & paper | Main contribution | Suggested stage | Links |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 | **PMM**<br>Programmatic Multimodal Memory: Learning to Read Long Videos with Code | Searches multi-scale, timestamped video memory in Python and uses the results to select raw clips for inspection. | [![Memory & State Representation](https://img.shields.io/badge/Memory-b8921a?style=flat)](../README.md#memory-state) [![Evidence Acquisition](https://img.shields.io/badge/Acquisition-c0609f?style=flat)](../README.md#evidence-acquisition) | [![arXiv 2026](https://img.shields.io/badge/arXiv-2026-red?style=flat&labelColor=555)](https://arxiv.org/abs/2611.41408) [![Code](https://img.shields.io/github/stars/Shadow-Weave/PMM?style=flat&logo=github&logoColor=white&label=Code&labelColor=24292f&color=57606a)](https://github.com/Shadow-Weave/PMM) [Project](https://shadow-weave.github.io/PMM/) |
 
 <!-- Add a row above this comment for each method. Remove the empty-state sentence when the first entry is added. This page is maintained manually and is not overwritten by scripts/catalog.py. -->
 
