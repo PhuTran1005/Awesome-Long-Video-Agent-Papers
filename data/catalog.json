@@ -1433,8 +1433,8 @@
       "title": "MemoryCard: Topic-Aware Multi-Modal Clue Compression for Long-Video Question Answering",
       "authors": "Qing Yang and Pengcheng Huang and Xinze Li and Zhenghao Liu and Yukun Yan and Yu Gu and Ge Yu and Gang Li and Maosong Sun",
       "year": 2026,
-      "venue": "Preprint",
-      "url": "https://arxiv.org/abs/2606.05917",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "url": "https://aclanthology.org/2026.emnlp-main.553/",
       "link_label": "Paper",
       "enabling": true,
       "citation_keys": [
